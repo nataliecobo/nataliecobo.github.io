@@ -17,5 +17,4 @@ Campus Mail Code: 2150
 
 #### Email:
 
-cobo [at] lhlt [dot] mpg [dot] de  
 nataliecobo [at] ucsb [dot] edu
